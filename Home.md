@@ -1,9 +1,9 @@
 # User Configuration Guide
 
-1 Install based on the requirements in the README
-2 Copy or link the script so NZBGet shows it as available
-3 Configure with your API Key, Pause Ratio, and Quota
-4 Setup NZBGet to run a timed task to check and pause if over quote, and a catch-all job to unpause 
+1. Install based on the requirements in the README
+2. Copy or link the script so NZBGet shows it as available
+3. Configure with your API Key, Pause Ratio, and Quota
+4. Setup NZBGet to run a timed task to check and pause if over quote, and a catch-all job to unpause 
 
 ## Configuration Screenshots
 
@@ -18,3 +18,4 @@ Run the generic NZBGet 'unpause' script at 2am, when traffi  metering is off (un
 
 
 
+.
